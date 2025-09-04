@@ -1,0 +1,21 @@
+Input: 28x28x1
+  ↓
+Conv1 (10 filters, 5x5) → 24x24x10
+  ↓
+ReLU + MaxPool (2x2) → 12x12x10
+  ↓
+Conv2 (20 filters, 5x5) → 8x8x20
+  ↓
+ReLU + MaxPool (2x2) → 4x4x20
+  ↓
+Dropout (25%)
+  ↓
+Flatten → 320
+  ↓
+Fully Connected (50 nodes) → 50
+  ↓
+ReLU
+  ↓
+Fully Connected (10 nodes) → 10
+  ↓
+Log Softmax → Output (10 probabilities)
